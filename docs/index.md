@@ -125,6 +125,11 @@ page_class: home-page
         <h3>conflux</h3><p>A small shared-context and event-bus library for decoupled communication between independent components.</p>
         <div class="card-links"><a href="/projects/conflux/">Overview <span aria-hidden="true">→</span></a></div>
       </article>
+      <article class="project-card">
+        <div class="project-card-top"><img class="project-motif" src="/assets/images/j7m-mark.svg" alt=""><div class="project-label">Distributed applications</div></div>
+        <h3>J7M</h3><p>Java 25 distributed-object middleware with live remote-object references, decentralized discovery and application packaging and activation.</p>
+        <div class="card-links"><a href="https://www.egothor.org/J7M/">Overview <span aria-hidden="true">→</span></a><a href="https://github.com/Egothor/J7M">GitHub <span aria-hidden="true">→</span></a></div>
+      </article>
     </div>
   </div>
 </section>

@@ -9,7 +9,7 @@ page_class: projects-page
 <section class="page-hero shell page-hero--compact">
   <p class="eyebrow"><span></span> Proyectos actuales de ingeniería e investigación</p>
   <h1>Proyectos</h1>
-  <p class="page-lede">Cinco líneas activas, desde recuperación de información regulada hasta evidencia de aseguramiento de software, infraestructura criptográfica, stemming multilingüe y coordinación Java focalizada.</p>
+  <p class="page-lede">Seis líneas activas, desde recuperación de información regulada hasta evidencia de aseguramiento de software, infraestructura criptográfica, stemming multilingüe, coordinación Java y aplicaciones distribuidas.</p>
 </section>
 
 <section class="section shell section--tight-top">
@@ -19,6 +19,7 @@ page_class: projects-page
     <article class="project-card"><div class="project-card-top"><img class="project-motif" src="/assets/images/zeroecho-mark.svg" alt=""><div class="project-label">Sistemas criptográficos</div></div><h2>ZeroEcho</h2><p>Criptografía clásica, poscuántica e híbrida con límites de claves explícitos, flujos resilientes y una capa PKI en expansión.</p><div class="tag-row"><span>PQC</span><span>PKI</span><span>Offline</span></div><div class="card-links"><a href="/es/projects/zeroecho/">Explorar proyecto →</a></div></article>
     <article class="project-card"><div class="project-card-top"><img class="project-motif" src="/assets/images/radixor-mark.svg" alt=""><div class="project-label">Ingeniería lingüística</div></div><h2>Radixor</h2><p>Stemming por patch commands entrenado con diccionarios, con evidencia de veinte idiomas y modelos compactos para Java/Python.</p><div class="tag-row"><span>20 idiomas</span><span>Java + Python</span><span>BSD-3-Clause</span></div><div class="card-links"><a href="/es/projects/radixor/">Explorar proyecto →</a></div></article>
     <article class="project-card"><div class="project-card-top"><img class="project-motif" src="/assets/images/conflux-mark.svg" alt=""><div class="project-label">Infraestructura Java</div></div><h2>conflux</h2><p>Contexto compartido y eventos de cambio con seguridad de tipos para componentes Java desacoplados y una API deliberadamente pequeña.</p><div class="tag-row"><span>Claves tipadas</span><span>Eventos</span><span>Thread-safe</span></div><div class="card-links"><a href="/es/projects/conflux/">Explorar proyecto →</a></div></article>
+    <article class="project-card"><div class="project-card-top"><img class="project-motif" src="/assets/images/j7m-mark.svg" alt=""><div class="project-label">Aplicaciones distribuidas</div></div><h2>J7M</h2><p>Middleware de objetos distribuidos para Java 25 con referencias activas a objetos remotos, descubrimiento descentralizado y empaquetado y activación de aplicaciones.</p><div class="tag-row"><span>Java 25</span><span>gRPC</span><span>Objetos distribuidos</span></div><div class="card-links"><a href="https://www.egothor.org/J7M/">Explorar proyecto →</a><a href="https://github.com/Egothor/J7M">GitHub →</a></div></article>
   </div>
 </section>
 

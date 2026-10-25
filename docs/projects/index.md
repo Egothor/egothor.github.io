@@ -8,7 +8,7 @@ page_class: projects-page
 <section class="page-hero shell page-hero--compact">
   <p class="eyebrow"><span></span> Current engineering and research projects</p>
   <h1>Projects</h1>
-  <p class="page-lede">Five active lines of work, from regulated information retrieval to software-assurance evidence, cryptographic infrastructure, multilingual stemming and focused Java coordination.</p>
+  <p class="page-lede">Six active lines of work, from regulated information retrieval to software-assurance evidence, cryptographic infrastructure, multilingual stemming, Java coordination and distributed applications.</p>
 </section>
 
 <section class="section shell section--tight-top">
@@ -18,6 +18,7 @@ page_class: projects-page
     <article class="project-card"><div class="project-card-top"><img class="project-motif" src="/assets/images/zeroecho-mark.svg" alt=""><div class="project-label">Cryptographic systems</div></div><h2>ZeroEcho</h2><p>Classical, post-quantum and hybrid cryptography with explicit key boundaries, resilient workflows and a growing PKI service layer.</p><div class="tag-row"><span>PQC</span><span>PKI</span><span>Offline</span></div><div class="card-links"><a href="/projects/zeroecho/">Explore project →</a></div></article>
     <article class="project-card"><div class="project-card-top"><img class="project-motif" src="/assets/images/radixor-mark.svg" alt=""><div class="project-label">Language engineering</div></div><h2>Radixor</h2><p>Dictionary-trained patch-command stemming with twenty-language research evidence and compact Java/Python runtime models.</p><div class="tag-row"><span>20 languages</span><span>Java + Python</span><span>BSD-3-Clause</span></div><div class="card-links"><a href="/projects/radixor/">Explore project →</a></div></article>
     <article class="project-card"><div class="project-card-top"><img class="project-motif" src="/assets/images/conflux-mark.svg" alt=""><div class="project-label">Java infrastructure</div></div><h2>conflux</h2><p>Type-safe shared processing context and change events for decoupled Java components with a deliberately small API.</p><div class="tag-row"><span>Type-safe keys</span><span>Events</span><span>Thread-safe</span></div><div class="card-links"><a href="/projects/conflux/">Explore project →</a></div></article>
+    <article class="project-card"><div class="project-card-top"><img class="project-motif" src="/assets/images/j7m-mark.svg" alt=""><div class="project-label">Distributed applications</div></div><h2>J7M</h2><p>Java 25 distributed-object middleware with live remote-object references, decentralized discovery and application packaging and activation.</p><div class="tag-row"><span>Java 25</span><span>gRPC</span><span>Distributed objects</span></div><div class="card-links"><a href="https://www.egothor.org/J7M/">Explore project →</a><a href="https://github.com/Egothor/J7M">GitHub →</a></div></article>
   </div>
 </section>
 
