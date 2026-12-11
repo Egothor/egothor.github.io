@@ -40,7 +40,7 @@ page_class: about-page
 </section>
 
 <section class="section shell">
-  <div class="section-heading section-heading--split"><div><p class="section-kicker">Aktuelle Richtung</p><h2>Fünf Projekte, vier Engineering-Bereiche.</h2></div><p>EGOTHOR v4 kehrt zur regulierten Suche zurück; MethodAtlas adressiert Software Assurance; ZeroEcho entwickelt moderne kryptographische Systeme; Radixor erneuert die Sprachtechnologie; conflux stellt fokussierte Java-Infrastruktur bereit.</p></div>
+  <div class="section-heading section-heading--split"><div><p class="section-kicker">Aktuelle Richtung</p><h2>Fünf Projekte, vier Engineering-Bereiche.</h2></div><p>EGOTHOR v4 bietet eine wiederverwendbare Java-Bibliothek für die Volltextsuche und einen Suchserver mit Zugriffskontrolle pro Index; MethodAtlas adressiert Software Assurance; ZeroEcho entwickelt moderne kryptographische Systeme; Radixor erneuert die Sprachtechnologie; conflux stellt fokussierte Java-Infrastruktur bereit.</p></div>
   <div class="project-mini-row"><a href="/de/projects/egothor-v4/"><img src="/assets/images/egothor-v4-mark.svg" alt=""><span>EGOTHOR v4</span></a><a href="/de/projects/methodatlas/"><img src="/assets/images/methodatlas-mark.svg" alt=""><span>MethodAtlas</span></a><a href="/de/projects/zeroecho/"><img src="/assets/images/zeroecho-mark.svg" alt=""><span>ZeroEcho</span></a><a href="/de/projects/radixor/"><img src="/assets/images/radixor-mark.svg" alt=""><span>Radixor</span></a><a href="/de/projects/conflux/"><img src="/assets/images/conflux-mark.svg" alt=""><span>conflux</span></a></div>
 </section>
 

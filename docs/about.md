@@ -40,7 +40,7 @@ page_class: about-page
 </section>
 
 <section class="section shell">
-  <div class="section-heading section-heading--split"><div><p class="section-kicker">Current direction</p><h2>Five projects, four engineering domains.</h2></div><p>EGOTHOR v4 returns to regulated search; MethodAtlas addresses software assurance; ZeroEcho develops modern cryptographic systems; Radixor renews language technology; and conflux provides focused Java infrastructure.</p></div>
+  <div class="section-heading section-heading--split"><div><p class="section-kicker">Current direction</p><h2>Five projects, four engineering domains.</h2></div><p>EGOTHOR v4 provides a reusable Java full-text search library and a search server with index-level access controls; MethodAtlas addresses software assurance; ZeroEcho develops modern cryptographic systems; Radixor renews language technology; and conflux provides focused Java infrastructure.</p></div>
   <div class="project-mini-row"><a href="/projects/egothor-v4/"><img src="/assets/images/egothor-v4-mark.svg" alt=""><span>EGOTHOR v4</span></a><a href="/projects/methodatlas/"><img src="/assets/images/methodatlas-mark.svg" alt=""><span>MethodAtlas</span></a><a href="/projects/zeroecho/"><img src="/assets/images/zeroecho-mark.svg" alt=""><span>ZeroEcho</span></a><a href="/projects/radixor/"><img src="/assets/images/radixor-mark.svg" alt=""><span>Radixor</span></a><a href="/projects/conflux/"><img src="/assets/images/conflux-mark.svg" alt=""><span>conflux</span></a></div>
 </section>
 

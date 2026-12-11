@@ -40,7 +40,7 @@ page_class: about-page
 </section>
 
 <section class="section shell">
-  <div class="section-heading section-heading--split"><div><p class="section-kicker">当前方向</p><h2>五个项目，四个工程领域。</h2></div><p>EGOTHOR v4 回到受监管搜索；MethodAtlas 面向软件保障；ZeroEcho 开发现代密码系统；Radixor 延续语言技术研究；conflux 提供聚焦的 Java 基础设施。</p></div>
+  <div class="section-heading section-heading--split"><div><p class="section-kicker">当前方向</p><h2>五个项目，四个工程领域。</h2></div><p>EGOTHOR v4 提供可复用的 Java 全文搜索库和支持索引级访问控制的搜索服务器；MethodAtlas 面向软件保障；ZeroEcho 开发现代密码系统；Radixor 延续语言技术研究；conflux 提供聚焦的 Java 基础设施。</p></div>
   <div class="project-mini-row"><a href="/zh/projects/egothor-v4/"><img src="/assets/images/egothor-v4-mark.svg" alt=""><span>EGOTHOR v4</span></a><a href="/zh/projects/methodatlas/"><img src="/assets/images/methodatlas-mark.svg" alt=""><span>MethodAtlas</span></a><a href="/zh/projects/zeroecho/"><img src="/assets/images/zeroecho-mark.svg" alt=""><span>ZeroEcho</span></a><a href="/zh/projects/radixor/"><img src="/assets/images/radixor-mark.svg" alt=""><span>Radixor</span></a><a href="/zh/projects/conflux/"><img src="/assets/images/conflux-mark.svg" alt=""><span>conflux</span></a></div>
 </section>
 

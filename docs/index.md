@@ -101,9 +101,9 @@ page_class: home-page
     </div>
     <div class="project-grid project-grid--portfolio home-project-grid">
       <article class="project-card project-card--spotlight">
-        <div class="project-card-top"><img class="project-motif" src="/assets/images/egothor-v4-mark.svg" alt=""><div class="project-label">Regulated search · Private beta</div></div>
-        <h3>EGOTHOR v4</h3><p>Search infrastructure for environments where clearance, classification, integrity, compartments and conflict boundaries shape retrieval and disclosure.</p>
-        <div class="card-links"><a href="/projects/egothor-v4/">Preview <span aria-hidden="true">→</span></a></div>
+        <div class="project-card-top"><img class="project-motif" src="/assets/images/egothor-v4-mark.svg" alt=""><div class="project-label">Regulated search · Public repository</div></div>
+        <h3>EGOTHOR v4</h3><p>Full-text search with an embeddable Java kernel and a server that enforces access policies on indexes.</p>
+        <div class="card-links"><a href="/projects/egothor-v4/">Explore project <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="project-card project-card--methodatlas">
         <div class="project-card-top"><img class="project-motif" src="/assets/images/methodatlas-mark.svg" alt=""><div class="project-label">Software assurance</div></div>
